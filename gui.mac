@@ -1,0 +1,31 @@
+#
+# Customize the GUI menu bar
+#
+/control/execute icons.mac
+#
+# File menu :
+/gui/addMenu file File
+/gui/addButton file Quit exit
+#
+# Run menu :
+/gui/addMenu run Run
+/gui/addButton run "beamOn 1" "/run/beamOn 1"
+/gui/addButton run run1 "/control/execute run1.mac"
+#
+# Field menu :
+/gui/addMenu field Field
+/gui/addButton field "off"      "/B5/field/value 0     tesla"
+/gui/addButton field "70 G"     "/B5/field/value 0.007 tesla"
+/gui/addButton field "100 G"    "/B5/field/value 0.010 tesla"
+/gui/addButton field "120 G"    "/B5/field/value 0.012 tesla"
+#
+# Viewer menu :
+/gui/addMenu viewer Viewer
+/gui/addButton viewer "Set style surface" "/vis/viewer/set/style surface"
+/gui/addButton viewer "Set style wireframe" "/vis/viewer/set/style wireframe"
+/gui/addButton viewer "Refresh viewer" "/vis/viewer/refresh"
+/gui/addButton viewer "Update viewer (interaction or end-of-file)" "/vis/viewer/update"
+/gui/addButton viewer "Flush viewer (= refresh + update)" "/vis/viewer/flush"
+/gui/addButton viewer "Update scene" "/vis/scene/notifyHandlers"
+#
+/gui/addIcon "Run beam on" user_icon "/run/beamOn 1" run.png

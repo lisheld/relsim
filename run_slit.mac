@@ -1,0 +1,8 @@
+# Default batch run: non-uniform field, B=101.3G at slit
+# For custom params use: ./run.sh -B 101.3 -V 3800 -N 10000000
+/run/initialize
+/B5/field/corrections ../non-uniform
+/B5/field/slitValue 101.3 gauss
+/B5/field/voltage 3800 volt
+/run/printProgress 1000000
+/run/beamOn 10000000

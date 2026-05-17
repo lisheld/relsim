@@ -1,0 +1,12 @@
+build/
+*.o
+*.d
+*.png
+*.html
+*.root
+.DS_Store
+__pycache__/
+.venv/
+*.pyc
+G4History.macro
+relsim_h1_*.csv
